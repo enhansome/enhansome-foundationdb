@@ -20,11 +20,11 @@
                 "id": 114187903,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T05:37:42Z",
+                "last_commit": "2026-11-29T06:43:18Z",
                 "open_issues": 894,
                 "owner": "apple",
                 "repo": "foundationdb",
-                "stars": 16879,
+                "stars": 16881,
                 "topics": [
                   "acid",
                   "distributed-database",
@@ -54,11 +54,11 @@
                 "id": 114187903,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T05:37:42Z",
+                "last_commit": "2026-11-29T06:43:18Z",
                 "open_issues": 894,
                 "owner": "apple",
                 "repo": "foundationdb",
-                "stars": 16879,
+                "stars": 16881,
                 "topics": [
                   "acid",
                   "distributed-database",
@@ -88,11 +88,11 @@
                 "id": 114187903,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T05:37:42Z",
+                "last_commit": "2026-11-29T06:43:18Z",
                 "open_issues": 894,
                 "owner": "apple",
                 "repo": "foundationdb",
-                "stars": 16879,
+                "stars": 16881,
                 "topics": [
                   "acid",
                   "distributed-database",
@@ -122,11 +122,11 @@
                 "id": 114187903,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T05:37:42Z",
+                "last_commit": "2026-11-29T06:43:18Z",
                 "open_issues": 894,
                 "owner": "apple",
                 "repo": "foundationdb",
-                "stars": 16879,
+                "stars": 16881,
                 "topics": [
                   "acid",
                   "distributed-database",
@@ -569,10 +569,10 @@
             "language": "Go",
             "license": "NOASSERTION",
             "last_commit": "2026-11-25T22:02:24Z",
-            "open_issues": 1502,
+            "open_issues": 1501,
             "owner": "hashicorp",
             "repo": "vault",
-            "stars": 36572,
+            "stars": 36576,
             "topics": [
               "go",
               "secrets",
@@ -593,11 +593,11 @@
             "id": 114187903,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T05:37:42Z",
+            "last_commit": "2026-11-29T06:43:18Z",
             "open_issues": 894,
             "owner": "apple",
             "repo": "foundationdb",
-            "stars": 16879,
+            "stars": 16881,
             "topics": [
               "acid",
               "distributed-database",
@@ -944,7 +944,7 @@
             "open_issues": 190,
             "owner": "deepseek-ai",
             "repo": "3FS",
-            "stars": 10520,
+            "stars": 10523,
             "topics": [
               "distributed-file-system"
             ]
@@ -1148,7 +1148,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:52:42.889Z",
+    "last_updated": "2026-11-29T13:13:53.305Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of FoundationDB resources",
