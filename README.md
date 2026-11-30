@@ -4,7 +4,7 @@
 
 Important links:
 
-* [GitHub repo](https://github.com/apple/foundationdb/) ⭐ 16,881 | 🐛 894 | 🌐 C++ | 📅 2026-11-29
+* [GitHub repo](https://github.com/apple/foundationdb/) ⭐ 16,882 | 🐛 899 | 🌐 C++ | 📅 2026-11-30
 * [Documentation](https://apple.github.io/foundationdb/contents.html)
   * [Downloads](https://apple.github.io/foundationdb/downloads.html)
 * [Community Forum](https://forums.foundationdb.org/)
@@ -15,23 +15,23 @@ Important links:
 Official bindings:
 
 * [Python](https://apple.github.io/foundationdb/api-python.html)
-  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/python-recipes) ⭐ 16,881 | 🐛 894 | 🌐 C++ | 📅 2026-11-29
+  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/python-recipes) ⭐ 16,882 | 🐛 899 | 🌐 C++ | 📅 2026-11-30
   * [Class Scheduling tutorial](https://apple.github.io/foundationdb/class-scheduling.html#class-scheduling-application)
 * [Ruby](https://apple.github.io/foundationdb/api-ruby.html)
-  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/ruby-recipes) ⭐ 16,881 | 🐛 894 | 🌐 C++ | 📅 2026-11-29
+  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/ruby-recipes) ⭐ 16,882 | 🐛 899 | 🌐 C++ | 📅 2026-11-30
   * [Class Scheduling tutorial](https://apple.github.io/foundationdb/class-scheduling-ruby.html)
 * [Java](https://apple.github.io/foundationdb/javadoc/index.html)
-  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/java-recipes) ⭐ 16,881 | 🐛 894 | 🌐 C++ | 📅 2026-11-29
+  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/java-recipes) ⭐ 16,882 | 🐛 899 | 🌐 C++ | 📅 2026-11-30
   * [Class Scheduling tutorial](https://apple.github.io/foundationdb/class-scheduling-java.html)
 * [Go](https://godoc.org/github.com/apple/foundationdb/bindings/go/src/fdb)
-  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/go-recipes) ⭐ 16,881 | 🐛 894 | 🌐 C++ | 📅 2026-11-29
+  * [Recipes](https://github.com/apple/foundationdb/tree/master/recipes/go-recipes) ⭐ 16,882 | 🐛 899 | 🌐 C++ | 📅 2026-11-30
   * [Class Scheduling tutorial](https://apple.github.io/foundationdb/class-scheduling-go.html)
 * [C](https://apple.github.io/foundationdb/api-c.html)
   * No tutorial yet :(
 
 Community bindings (varying levels of production-readiness):
 
-* [Rust](https://github.com/foundationdb-rs/foundationdb-rs) ⭐ 239 | 🐛 53 | 🌐 Rust | 📅 2026-11-28 (@fdb-rs's community)
+* [Rust](https://github.com/foundationdb-rs/foundationdb-rs) ⭐ 239 | 🐛 55 | 🌐 Rust | 📅 2026-11-30 (@fdb-rs's community)
 * [C#/.NET](https://github.com/Doxense/foundationdb-dotnet-client) ⭐ 159 | 🐛 20 | 🌐 C# | 📅 2026-11-24 (@Doxense)
 * [Elixir](https://github.com/ananthakumaran/fdb) ⭐ 53 | 🐛 1 | 🌐 Elixir | 📅 2023-05-27 (@ananthakumaran)
 * [Swift](https://github.com/kirilltitov/FDBSwift) ⭐ 47 | 🐛 1 | 🌐 Swift | 📅 2026-10-12 (@kirilltitov)
@@ -45,7 +45,7 @@ Community bindings (varying levels of production-readiness):
 * [Clojure Record-Layer](https://github.com/exoscale/vinyl) ⭐ 17 | 🐛 4 | 🌐 Clojure | 📅 2026-11-18 (@exoscale)
 * [Clojure](https://github.com/alex-dixon/clj-foundationdb) ⭐ 6 | 🐛 0 | 🌐 Clojure | 📅 2018-08-04 (@alex-dixon)
 * [Julia](https://github.com/tanmaykm/FoundationDB.jl) ⭐ 3 | 🐛 0 | 🌐 Julia | 📅 2019-01-10 (@tanmaykm)
-* [Python asyncio](https://github.com/amirouche/asyncio-foundationdb) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-04-29 (@amirouche)
+* [Python asyncio](https://github.com/amirouche/asyncio-foundationdb) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-29 (@amirouche)
 * [Tokio/Rust](https://fdb-rs.github.io/) (@rajivr)
 * [NodeJS](https://www.npmjs.com/package/foundationdb) (@josephg)
   * [Example repo](https://github.com/bbonnin/foundationdb-examples) ⭐ 4 | 🐛 0 | 🌐 CSS | 📅 2013-09-06 (@bbonnin)
@@ -54,8 +54,8 @@ Community bindings (varying levels of production-readiness):
 
 Experimental/Proof of Concept:
 
-* [Hashicorp Vault](https://github.com/hashicorp/vault/pull/4900) ⭐ 36,576 | 🐛 1,501 | 🌐 Go | 📅 2026-11-25
-* [FoundationDB's example Python layers](https://github.com/apple/foundationdb/tree/master/layers) ⭐ 16,881 | 🐛 894 | 🌐 C++ | 📅 2026-11-29
+* [Hashicorp Vault](https://github.com/hashicorp/vault/pull/4900) ⭐ 36,575 | 🐛 1,502 | 🌐 Go | 📅 2026-11-30
+* [FoundationDB's example Python layers](https://github.com/apple/foundationdb/tree/master/layers) ⭐ 16,882 | 🐛 899 | 🌐 C++ | 📅 2026-11-30
   * [simpledoc.py](https://github.com/AydinSakar/python-layers/blob/master/lib/simpledoc.py) (missing from main repo)
 * [OpenTick](https://github.com/opentradesolutions/opentick) ⭐ 206 | 🐛 0 | 🌐 C++ | 📅 2020-10-25 (@opentradesolutions)
 * [Query Language](https://github.com/janderland/fql) ⭐ 154 | 🐛 15 | 🌐 Go | 📅 2026-11-15 (@janderland)
@@ -76,7 +76,7 @@ Experimental/Proof of Concept:
 
 Production:
 
-* [DeepSeek Fire-Flyer File System (3FS)](https://github.com/deepseek-ai/3FS) ⭐ 10,523 | 🐛 190 | 🌐 C++ | 📅 2026-11-28
+* [DeepSeek Fire-Flyer File System (3FS)](https://github.com/deepseek-ai/3FS) ⭐ 10,526 | 🐛 190 | 🌐 C++ | 📅 2026-11-28
 * [FoundationDB document layer](https://foundationdb.github.io/fdb-document-layer)
 * [FoundationDB record layer](https://www.github.com/foundationdb/fdb-record-layer)
 
@@ -160,4 +160,4 @@ Production:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
